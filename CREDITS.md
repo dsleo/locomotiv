@@ -38,6 +38,14 @@ Licences : [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr) · [
 | `photos/mikado.jpg` | Mikado 141 R 568 | Didier Duforest | CC BY 2.5 | [141-R-568-a.jpg](https://commons.wikimedia.org/wiki/File:141-R-568-a.jpg) |
 | `photos/mountain.jpg` | Mountain 241 P 17 | Didier Duforest | CC BY-SA 4.0 | [241-P-17-Paris-Est-a.jpg](https://commons.wikimedia.org/wiki/File:241-P-17-Paris-Est-a.jpg) |
 | `photos/trenitalia.jpg` | Trenitalia Frecciarossa | Florian Pépellin | CC BY-SA 4.0 | [TGV Frecciarossa Milan-Paris à Modane (avril 2022).JPG](https://commons.wikimedia.org/wiki/File:TGV_Frecciarossa_Milan-Paris_%C3%A0_Modane_(avril_2022).JPG) |
+| `photos/orient.jpg` | Orient Express (VSOE) | Tomáš Ságner | CC BY-SA 3.0 | [Mieroszów, Orient Express (VSOE), 16. 7. 2007 (a).jpg](https://commons.wikimedia.org/wiki/File:Mieroszów,_Orient_Express_(VSOE),_16._7._2007_(a).jpg) |
+| `photos/jacobite.jpg` | Le Jacobite | Eric Kilby | CC BY-SA 4.0 | [Glenfinnan Viaduct - Jacobite Express.jpg](https://commons.wikimedia.org/wiki/File:Glenfinnan_Viaduct_-_Jacobite_Express.jpg) |
+| `photos/glacier.jpg` | Glacier Express | Kabelleger / David Gubler | CC BY-SA 4.0 | [RhB Ge 4-4 II 614 Glacier Express on Landwasser Viaduct.jpg](https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_II_614_Glacier_Express_on_Landwasser_Viaduct.jpg) |
+| `photos/shinkansen.jpg` | Shinkansen N700A | MaedaAkihiko | CC BY-SA 4.0 | [Series-N700a-Mt.Fuji.jpg](https://commons.wikimedia.org/wiki/File:Series-N700a-Mt.Fuji.jpg) |
+| `photos/metroparis.jpg` | Métro de Paris (MF 67 et MF 19) | Métroën | CC0 | [Porte d'Auteuil - Ligne 10 - 2025 - MF67 et MF19.jpg](https://commons.wikimedia.org/wiki/File:Porte_d'Auteuil_-_Ligne_10_-_2025_-_MF67_et_MF19.jpg) |
+| `photos/tube.jpg` | Tube de Londres (Victoria line) | Tom Page | CC BY-SA 2.0 | [London Underground 2009 Stock front.jpg](https://commons.wikimedia.org/wiki/File:London_Underground_2009_Stock_front.jpg) |
+| `photos/subway.jpg` | Métro de New York (R179) | Mtattrain | CC BY-SA 4.0 | [MTA NYC Subway Bombardier R179 train testing at Kings Highway.jpg](https://commons.wikimedia.org/wiki/File:MTA_NYC_Subway_Bombardier_R179_train_testing_at_Kings_Highway.jpg) |
+| `photos/metrotokyo.jpg` | Métro de Tokyo (ligne Ginza) | MaedaAkihiko | CC BY-SA 4.0 | [Ginza-Line-Series1031.jpg](https://commons.wikimedia.org/wiki/File:Ginza-Line-Series1031.jpg) |
 
 ## Vidéos
 
