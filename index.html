@@ -383,6 +383,9 @@ const persist=()=>{try{localStorage.setItem('carnet-v1',JSON.stringify(save))}ca
 /* Mode test : ajoute ?debug à l'adresse pour tout débloquer et voir tous les jeux. Il n'est pas mémorisé : sans ?debug, le jeu est normal. */
 const debug=/[?&]debug\b/.test(location.search);
 try{localStorage.removeItem('carnet-debug')}catch(e){}
+/* Retrouver une progression perdue : ?jusqua=lyria débloque tous les trains jusqu'à celui-là (sans jamais faire reculer), puis s'efface de l'adresse. */
+{const p=new URLSearchParams(location.search),i=TRAINS.findIndex(t=>t.id===p.get('jusqua'));
+if(i>=0){save.trips=Math.max(save.trips,i);persist();p.delete('jusqua');history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash)}}
 const unlockedN=()=>debug?TRAINS.length:Math.min(TRAINS.length,1+save.trips);
 const unlocked=t=>TRAINS.indexOf(t)<unlockedN();
 const S={v:'home',id:'picasso',pick:'picasso',play:null,sg:null,confirm:false,gt:'picasso',gk:null,g:null,other:null};
